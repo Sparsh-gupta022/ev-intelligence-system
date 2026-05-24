@@ -110,6 +110,38 @@ Open your browser at **http://localhost:8501**
 
 ---
 
+## 📸 Dashboard Screenshots
+
+### 🏠 Input Page
+![Input Page](screenshots/1_input_page.png)
+
+---
+
+### 📊 Core Predictions
+![Core Predictions](screenshots/2_core_predictions.png)
+
+---
+
+### 🏛️ CAFV Eligibility
+![CAFV Eligibility](screenshots/3_cafv-eligibility.png)
+
+---
+
+### 🤖 EV Recommendations
+![EV Recommendations](screenshots/4_ev_recommendations.png)
+
+---
+
+### 📈 Market Insights
+![Market Insights](screenshots/5_market-insights.png)
+
+---
+
+### 📉 Analytics Dashboard
+![Analytics Dashboard](screenshots/6_analytics_dashboard.png)
+
+---
+
 ## 🔬 Quick CLI Test (without Streamlit)
 
 ```bash
